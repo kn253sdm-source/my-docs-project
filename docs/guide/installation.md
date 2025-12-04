@@ -3,6 +3,6 @@
 вище.
 1. Склонуйте репозиторій.
 2. Встановіть залежності:
- ```bash
+```bash
 pip install -r requirements.txt
 ```
